@@ -1,0 +1,19 @@
+{
+  "name": "hagemi-codex",
+  "version": "1.0.0",
+  "description": "Standalone Windows companion for Codex, adapted from Hagemi Pet",
+  "type": "module",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "KCFindstr", "contributors": ["woyongroubaozi (Codex adaptation)"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woyongroubaozi/hagemi-pet-codex.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}

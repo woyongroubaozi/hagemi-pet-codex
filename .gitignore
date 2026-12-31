@@ -1,0 +1,15 @@
+node_modules/
+runtime/
+data/
+*.exe
+*.zip
+*.log
+*.bak
+*.tmp
+.env*
+codex-path.txt
+portable.flag
+dist/
+hooks.json
+settings.json
+auth.json
